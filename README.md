@@ -8,6 +8,8 @@
 ![PySide6](https://img.shields.io/badge/PySide6-6.x-41CD52?logo=qt&logoColor=white)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D4)
 
+**不想装 Python？直接下载 Windows 免安装版 → [Releases](https://github.com/Xy-StarYoung/star-shuati/releases/latest)**（解压双击即用，无需管理员权限）
+
 ![首页](docs/screenshots/home.png)
 
 ## 特性
@@ -32,7 +34,13 @@
 
 ## 快速开始
 
-### 直接跑源码
+### 方式一：下载即用（推荐给普通用户）
+
+去 [Releases](https://github.com/Xy-StarYoung/star-shuati/releases/latest) 下载
+`StarShuati_v1.0.0_Windows_x64.zip`，解压到任意目录，双击 `Star刷题工具.exe`。
+无需安装 Python，也无需管理员权限。
+
+### 方式二：从源码运行
 
 需要 Python 3.9+（推荐 3.12 / 3.13）。
 
