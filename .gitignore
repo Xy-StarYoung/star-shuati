@@ -9,8 +9,11 @@ env/
 
 # ---- 构建产物 ----
 build/
+build_tmp/
 dist/
 dist_build/
+dist_release/
+release_stage/
 *.manifest
 
 # ---- 运行时数据（本地题库 / 进度 / 配置 / 日志，绝不入库）----
