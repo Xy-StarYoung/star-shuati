@@ -3,6 +3,7 @@
 > 一个**离线、免安装、题库全靠自己导入**的桌面刷题器。双击即用，不需要 Python、不需要数据库、不联网也能刷。
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![CI](https://github.com/Xy-StarYoung/star-shuati/actions/workflows/ci.yml/badge.svg)](https://github.com/Xy-StarYoung/star-shuati/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.12%20%7C%203.13-3776AB?logo=python&logoColor=white)
 ![PySide6](https://img.shields.io/badge/PySide6-6.x-41CD52?logo=qt&logoColor=white)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D4)
@@ -36,8 +37,8 @@
 需要 Python 3.9+（推荐 3.12 / 3.13）。
 
 ```bash
-git clone <本仓库地址>
-cd Star刷题工具
+git clone https://github.com/Xy-StarYoung/star-shuati.git
+cd star-shuati
 python -m venv .venv
 .venv/Scripts/activate
 pip install -r requirements.txt
