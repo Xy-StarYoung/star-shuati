@@ -141,6 +141,8 @@ python tools/make_screenshots.py            # 重新生成 docs/screenshots
 
 ### 常见问题
 
+完整使用手册（安装升级、导入细则、备份恢复、全部 FAQ）见 [docs/使用说明.md](docs/使用说明.md)。
+
 **启动后窗口一闪就没了？**
 看 exe 同目录的 `star_shuati.log`；日志也没有，说明更早就挂了，
 用 `console=True` 重新打包一次能看到真实报错。
@@ -271,7 +273,7 @@ Layering rule: **pages only describe appearance, grading/state lives in `qt_ui`,
 
 ### Bank format
 
-Full spec: [docs/题库格式.md](docs/题库格式.md) (Chinese). Minimal example:
+Full spec: [docs/题库格式.md](docs/题库格式.md) (bilingual; English section included). Minimal example:
 
 ```json
 {
@@ -299,6 +301,9 @@ python tools/make_screenshots.py            # regenerate docs/screenshots
 ```
 
 ### FAQ
+
+Full user manual (installation, upgrade, import details, backup/restore, complete FAQ):
+[docs/manual.en.md](docs/manual.en.md).
 
 **The window flashes and disappears.** Check `star_shuati.log` next to the exe. No log at all means
 it crashed even earlier — rebuild with `console=True` to see the real traceback.

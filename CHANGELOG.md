@@ -1,6 +1,31 @@
-# 变更记录 · Star刷题工具
+# 变更记录 · Changelog
 
 本文件按版本倒序列出主要变更。v1.3 之前为非公开迭代，不作记录。
+
+> **English:** the detailed history below is kept in Chinese. A summary of the current release
+> follows; older entries are not translated.
+
+## v1.0.0 (2026-12-03) — English summary
+
+**Theme: open-source release.** Renamed to Star Quiz Tool, one round of code cleanup, and the repo
+gained a license, README, tests and CI. Future development continues from this version.
+
+- **Rebranding** — product name is now Star刷题工具 / Star Quiz Tool; version reset to `v1.0.0`;
+  app id `StarShuati.Desktop.1`; log file `star_shuati.log`; icon and home illustration are drawn in
+  code by `tools/make_assets.py`, so the repo carries no third-party artwork.
+- **Dead code removed (~450 lines)** — unused Flask blueprint in `main.py`, duplicated config loading
+  (config is now injected as one shared dict), `STATIC` / `FONT_SCALES` / `wait_port_free()` /
+  `progress_path()`, the obsolete `RATIO_VALUES` / `RATIO_MODES` "free ratio" branches (the window
+  has been locked to 3:2 since v2.0.5), `set_win_ratio()` / `restart_app()` / `show_list()`, the
+  `FFQ_RESTARTED` restart branch, a dozen unused page/widget methods, and all unused imports
+  (`pyflakes` is clean).
+- **Fixed** — sidebar navigation icons were always rendered at 1x DPR (`QGuiApplication` was never
+  imported and the resulting `NameError` was swallowed), making them blurry at 125%/150% scaling.
+- **Bank schema** — identifier changed from `firefly-bank` to `star-bank`; legacy files still import
+  (warning instead of error) and re-export as the new identifier.
+- **Engineering** — `LICENSE` (MIT), bilingual `README`, `CONTRIBUTING`, `requirements*.txt`,
+  `config.example.json`, `.gitignore`; `tests/test_api.py` (7 headless cases); GitHub Actions on
+  Windows with Python 3.12/3.13; packaging consolidated into a single `star.spec` (onedir) at 93 MB.
 
 ---
 
