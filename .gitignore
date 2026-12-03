@@ -1,0 +1,29 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.build-env/
+
+# ---- 构建产物 ----
+build/
+dist/
+dist_build/
+*.manifest
+
+# ---- 运行时数据（本地题库 / 进度 / 配置 / 日志，绝不入库）----
+config.json
+banks/
+progress/
+backups/
+*.log
+
+# ---- 编辑器 / 系统 ----
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini

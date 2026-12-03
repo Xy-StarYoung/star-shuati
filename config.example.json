@@ -1,0 +1,36 @@
+{
+  "server": {
+    "host": "127.0.0.1",
+    "port": 8011
+  },
+  "ai": {
+    "enabled": true,
+    "base_url": "https://api.deepseek.com/v1",
+    "api_key": "",
+    "model": "deepseek-chat",
+    "timeout": 90
+  },
+  "storage": {
+    "progress_file": "progress.json",
+    "save_delay_ms": 400
+  },
+  "ui": {
+    "theme": "auto",
+    "quiz_layout": "single",
+    "daily_goal": 50,
+    "show_art": true,
+    "font_scale": 100,
+    "gui_scale": 120,
+    "sidebar_collapsed": false,
+    "sidebar_width": 180,
+    "win_ratio": "3:2",
+    "win_geometry": "",
+    "bg_mode": "system",
+    "bg_color": "#eef1f5",
+    "home_style": "dashboard",
+    "practice_layout": "single",
+    "exam_layout": "card",
+    "window_dpi_aware": true,
+    "animations": true
+  }
+}

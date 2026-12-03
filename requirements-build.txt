@@ -1,0 +1,3 @@
+# 打包 exe 用的额外依赖（开发/发布时安装）
+-r requirements.txt
+pyinstaller>=6.10

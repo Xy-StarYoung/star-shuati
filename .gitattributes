@@ -1,0 +1,14 @@
+# 文本文件统一用 LF 入库（Windows 检出时会按 core.autocrlf 还原）
+* text=auto eol=lf
+
+# 二进制资源不要做换行转换
+*.otf binary
+*.ico binary
+*.png binary
+*.jpg binary
+*.zip binary
+
+# Windows 脚本保留 CRLF
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
